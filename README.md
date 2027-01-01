@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="gorseller/kapak-telefon.png">
-  <img src="gorseller/kapak.png" width="100%" alt="Fenvory: çalışma odasında dizüstü başında Fenvory ve yardımcı robotu">
+  <source media="(max-width: 600px)" srcset="gorseller/kapak-telefon-sunucu.png">
+  <img src="gorseller/kapak-sunucu.png" width="100%" alt="Fenvory: sunucu odasında dizüstüyle Fenvory ve yardımcı robotu">
 </picture>
 
 # Merhaba, ben Fenvory 👋
