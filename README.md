@@ -5,24 +5,24 @@
 
 # Merhaba, ben Fenvory 👋
 
-**İşini hızlandıran yapay zeka ve yazılım** üzerine çalışıyorum, kurulum ve BT desteği veriyorum. Öğrendiklerimi de videolarla paylaşıyorum.
+**Yapay zeka ve yazılımla işini hızlandırıyorum.** Kurulum ve BT desteği veriyorum, denediğim araçları da YouTube'da anlatıyorum.
 
 ## 🛠️ Hizmetler
 
 <picture>
   <source media="(max-width: 600px)" srcset="gorseller/hizmetler-telefon.png">
-  <img src="gorseller/hizmetler.png" width="100%" alt="Yapay zeka: işine uygun aracı seçme, kurma ve kullanma. Yazılım: ihtiyacına göre küçük araçlar ve kod. Kurulum ve BT desteği: bilgisayar, ağ ve sunucu kurulumu.">
+  <img src="gorseller/hizmetler.png" width="100%" alt="Yapay zeka: işine uygun aracı seçer, kurar ve öğretirim. Yazılım: işine özel araçlar ve kod yazarım. Kurulum ve BT desteği: bilgisayar, ağ ve sunucu kurar, sorunları çözerim.">
 </picture>
 
 <a href="https://www.instagram.com/fenvory">
   <picture>
     <source media="(max-width: 600px)" srcset="gorseller/teklif-telefon.png">
-    <img src="gorseller/teklif.png" width="100%" alt="Teklif için DM: ne yapmak istediğini birkaç cümleyle yaz, gerisini birlikte netleştirelim. Instagram'dan yaz.">
+    <img src="gorseller/teklif.png" width="100%" alt="Aklında bir iş mi var? Birkaç cümleyle anlat, sana uygun bir teklif hazırlayayım. Instagram'dan yaz.">
   </picture>
 </a>
 
 <a href="https://x.com/fenvory"><img src="gorseller/hesap-x2.png" height="40" alt="X'ten yaz"></a>
-<a href="https://fenvory.com"><img src="gorseller/hesap-site.png" height="40" alt="fenvory.com"></a>
+<a href="https://fenvory.com"><img src="gorseller/hesap-site.png" height="40" alt="fenvory.com (yakında)"></a>
 
 ## 🎬 Videolar ve ürünler
 
@@ -33,7 +33,7 @@
   </picture>
 </a>
 
-📦 Videolarda kullandığım kodları burada paylaşacağım. Ürünler hazırlık aşamasında, çıktığında ilk olarak burada duyuracağım.
+📦 Videolarda kullandığım kodları burada bulacaksın. Ürünlerim hazırlanıyor, çıkınca ilk burada duyuracağım.
 
 ## 🔗 Takip et
 
