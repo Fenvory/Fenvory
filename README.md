@@ -22,8 +22,8 @@
 </a>
 
 <a href="https://x.com/fenvory"><img src="gorseller/hesap-x2.png" height="40" alt="X'ten yaz"></a>
-<a href="https://fenvory.com"><img src="gorseller/hesap-site.png" height="40" alt="fenvory.com"></a>
-<a href="mailto:info@fenvory.com"><img src="gorseller/hesap-mail.png" height="40" alt="Mail at: info@fenvory.com"></a>
+<a href="https://fenvory.com"><img src="gorseller/dugme-site.png" height="40" alt="fenvory.com"></a>
+<a href="mailto:info@fenvory.com"><img src="gorseller/dugme-eposta.png" height="40" alt="E-posta gönder: info@fenvory.com"></a>
 
 ## 🎬 Videolar ve ürünler
 
